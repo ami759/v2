@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand & Semantic Colors */
+  --color-accent: #C8A487;
+  --color-success: #2E6F40;
+  --color-on-success: #FFFFFF;
+  --color-warning: #8C5A1E;
+  --color-on-warning: #FFFFFF;
+
+  /* Light Palette */
+  --color-light-primary: #24140B;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #3B281E;
+  --color-light-on-primary-container: #F6ECE7;
+  --color-light-secondary: #755940;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FDD5B6;
+  --color-light-on-secondary-container: #2B1704;
+  --color-light-tertiary: #091A1B;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-background: #FFF8F5;
+  --color-light-on-background: #1F1B18;
+  --color-light-surface: #FFF8F5;
+  --color-light-surface-dim: #E1D8D3;
+  --color-light-surface-bright: #FFF8F5;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FCF2EC;
+  --color-light-surface-container: #F6ECE7;
+  --color-light-surface-container-high: #F0E6E1;
+  --color-light-surface-container-highest: #EAE1DB;
+  --color-light-on-surface: #1F1B18;
+  --color-light-surface-variant: #EFDFD8;
+  --color-light-on-surface-variant: #4F4540;
+  --color-light-outline: #81756F;
+  --color-light-outline-variant: #D3C3BD;
+
+  /* Dark Palette */
+  --color-dark-primary: #DFC0B1;
+  --color-dark-on-primary: #24140B;
+  --color-dark-primary-container: #3B281E;
+  --color-dark-on-primary-container: #F6ECE7;
+  --color-dark-secondary: #E5BFA1;
+  --color-dark-on-secondary: #2B1704;
+  --color-dark-secondary-container: #5C412A;
+  --color-dark-on-secondary-container: #FFEEE2;
+  --color-dark-tertiary: #B7CACB;
+  --color-dark-on-tertiary: #223334;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-background: #161310;
+  --color-dark-on-background: #EAE1DB;
+  --color-dark-surface: #161310;
+  --color-dark-surface-dim: #110D0B;
+  --color-dark-surface-bright: #3D3835;
+  --color-dark-surface-container-lowest: #110D0B;
+  --color-dark-surface-container-low: #1F1B18;
+  --color-dark-surface-container: #231F1C;
+  --color-dark-surface-container-high: #2E2926;
+  --color-dark-surface-container-highest: #393430;
+  --color-dark-on-surface: #EAE1DB;
+  --color-dark-surface-variant: #4F4540;
+  --color-dark-on-surface-variant: #D3C3BD;
+  --color-dark-outline: #9B8E88;
+  --color-dark-outline-variant: #4F4540;
+
+  /* Spacing Gutters */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 80px;
+  --spacing-page-margin: 32px;
+
+  /* Font Families */
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-headline: "Vazirmatn", system-ui, sans-serif;
+  --font-title: "Vazirmatn", system-ui, sans-serif;
+  --font-body: "Vazirmatn", system-ui, sans-serif;
+  --font-label: "Vazirmatn", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+
+  /* Typography Scale */
+  --text-display-lg: 3.5rem;
+  --text-display-lg--line-height: 4rem;
+  --text-display-md: 2.75rem;
+  --text-display-md--line-height: 3.25rem;
+  --text-display-md-mobile: 1.75rem;
+  --text-display-md-mobile--line-height: 2.125rem;
+  --text-headline-lg: 2.25rem;
+  --text-headline-lg--line-height: 2.875rem;
+  --text-headline-lg-mobile: 1.625rem;
+  --text-headline-lg-mobile--line-height: 2.125rem;
+  --text-headline-md: 1.5rem;
+  --text-headline-md--line-height: 2.125rem;
+  --text-headline-sm: 1.125rem;
+  --text-headline-sm--line-height: 1.625rem;
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.5rem;
+  --text-body-lg: 1rem;
+  --text-body-lg--line-height: 1.625rem;
+  --text-body-md: 0.875rem;
+  --text-body-md--line-height: 1.375rem;
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-md: 0.75rem;
+  --text-label-md--line-height: 1rem;
+  --text-label-sm: 0.6875rem;
+  --text-label-sm--line-height: 0.875rem;
+  --text-mono-md: 0.8125rem;
+  --text-mono-md--line-height: 1.125rem;
+
+  /* Timing & Motion */
+  --ease-state-change: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-rack-glide: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    font-family: var(--font-body);
+  }
+}
+
+.jacket-3d-stage {
+  perspective: 1200px;
+}
+
+.jacket-3d-card {
+  transform-style: preserve-3d;
+  transition: transform 0.14s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+#three-rack-canvas {
+  touch-action: pan-y;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

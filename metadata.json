@@ -1,0 +1,6 @@
+{
+  "name": "ATELIER VÉRA",
+  "description": "تجربه خرید سه‌بعدی کاپشن‌های لوکس مردانه و زنانه روی رگال تعاملی واقعی — ATELIER VÉRA",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
